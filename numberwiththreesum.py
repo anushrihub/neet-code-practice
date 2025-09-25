@@ -30,8 +30,7 @@ def threesum(nums):
                 r -= 1 # To avoid duplicate, we move r pointer as well
                 while nums[l] == nums[l-1] and l < r: # This skips duplicate values for second number in triplet
                     l += 1
-    print(res)
-    # return(res)
+    return(res)
 
 nums = [-1,0,1,2,-1,-4]            
-threesum(nums)
+print(threesum(nums))

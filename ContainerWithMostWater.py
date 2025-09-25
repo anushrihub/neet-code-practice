@@ -9,11 +9,10 @@
 #     for i in range(len(height)):
 #         for j in range(i+1, len(height)):
 #             res = max(res, min(height[i], height[j]) * (j - i))
-#     return res --comment this for VS code output
-#     print(res)
+#     return res
 
 # height = [1,7,2,5,4,7,3,6]
-# maxarea(height)
+# print(maxarea(height))
 
 #two pointer solution
 # time complexity O(n)
@@ -40,8 +39,7 @@ def maxarea(height):
             l += 1
         else:
             r -=1
-    # return res
-    print(res)
+    return res
 
 height = [1,7,2,5,4,7,3,6]
-maxarea(height)
+print(maxarea(height))

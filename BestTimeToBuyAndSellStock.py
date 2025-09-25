@@ -12,8 +12,7 @@ def maxprofit(prices):
         else:
             l = r
         r += 1
-    # return maxp --- comment this for VScode output
-    print(maxp)
+    return maxp
 
 prices = [10,1,5,6,7,1]
 maxprofit(prices)

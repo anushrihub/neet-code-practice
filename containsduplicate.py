@@ -10,12 +10,11 @@
 #     for i in range(len(nums)):
 #         for j in range(i+1, len(nums)):
 #             if nums[i] == nums[j]:
-#                 print(True)
-#     else:
-#         print(False)
+#                  return True
+#     return False
 
 # nums = [1,2,2,4]
-# containsduplicate(nums)
+# print(containsduplicate(nums))
 
 # solution:2
 # time complexity:O(n log n)
@@ -23,12 +22,11 @@
 #     nums.sort()
 #     for i in range(1, len(nums)):
 #         if nums[i] == nums[i-1]:
-#             print(True)
-#     else:
-#         print(False)
+#             return True
+#         return False
 
 # nums = [1,2,3,4]
-# containsduplicate(nums)
+# print(containsduplicate(nums))
 
 # solution:3
 # time complexity:O(n)
@@ -36,22 +34,17 @@
 #     hashset = set()
 #     for i in nums:
 #         if i in hashset:
-#             print(True)
+#             return True
 #         hashset.add(i)
-#     print(True)
+#     return False
 
 # nums = [1,2,3,4]
-# hashmap(nums)
+# print(hashmap(nums))
 
 # solution:4
 # time complexity:O(n)
 def hashmap(nums):
-    hashmap = set()
-    hashmap.update(nums)
-    if len(nums) == len(hashmap):
-        print(True)
-    else:
-        print(False)
+    return len(set(nums)) < len(nums)
 
 nums = [1,2,3,4]
-hashmap(nums)
+print(hashmap(nums))

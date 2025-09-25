@@ -14,10 +14,10 @@
 
 #     for s in strs:
 #         res += str(len(s)) + '#' + s
-#     print(res)
+#     return res
 
 # strs = ["neet","code","love","you"]
-# encode(strs)
+# print(encode(strs))
 
 def decode(strs):
     res = []
@@ -31,7 +31,7 @@ def decode(strs):
         j = i + length
         res.append(strs[i:j])
         i = j
-    print(res)
+    return res
 
 strs = "4#neet4#code4#love3#you"
-decode(strs)
+print(decode(strs))

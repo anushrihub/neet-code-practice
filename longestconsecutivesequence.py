@@ -1,5 +1,5 @@
-#time complexity o(n * n)
-#space complexity o(n)
+#time complexity O(n * n)
+#space complexity O(n)
 
 # def brutforce_consecutive(nums):
 #     res = 0
@@ -13,10 +13,13 @@
             
 #         res = max(res, streak)
 
-#     print(res)
+#     return res
 
 # nums = [100,4,200,1,3,2] 
-# brutforce_consecutive(nums)
+# print(brutforce_consecutive(nums))
+
+# time complexity O(n)
+# space complexity O(n)
 
 def longest_consecutive(nums):
     res = 0
@@ -30,8 +33,8 @@ def longest_consecutive(nums):
                 streak += 1
                 curr +=1
             res = max(res, streak)
-    print(res)
+    return res
 
 nums =  [2,3,8,7,9,10]
-longest_consecutive(nums)
+print(longest_consecutive(nums))
 

@@ -2,18 +2,14 @@
 #Space complexity O(n)
 
 # def ispalindrome(strings):
-#     newstr = ' '
+#     newstr = ''
 #     for c in strings:
 #         if c.isalnum():
 #             newstr += c.lower()
-#     print(newstr)
-#     if newstr == newstr[::-1]:
-#         print(True)
-#     else:
-#         print(False)
+#     return newstr == newstr[::-1]
 
 # strings = "Was it a car or a cat I saw?"
-# ispalindrome(strings)
+# print(ispalindrome(strings))
 
 #Time complexity O(n)
 #Space complexity O(1)
@@ -27,13 +23,10 @@ class Solution:
                 l +=1
             while r > l and not self.alphanum(s[r]):
                 r -=1
-        #     if s[l].lower() != s[r].lower():
-        #         return False
-        # return True
-        if s[l].lower() != s[r].lower():
-            print(False)
-        else:
-            print(True)
+            if s[l].lower() != s[r].lower():
+                return False
+            l , r = l + 1, r - 1
+        return True
 
     def alphanum(self,c):
         return (ord('A') <= ord(c) <= ord('Z') or

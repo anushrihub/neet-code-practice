@@ -12,10 +12,10 @@
 #     for s in strs:
 #         ressort = ''.join(sorted(s))
 #         res[ressort].append(s)
-#     print(list(res.items()))
+#     return (list(res.values()))
 
 # strs= ["act","pots","tops","cat","stop","hat"]
-# groupanagram(strs)
+# print(groupanagram(strs))
 
 # solution:2
 # time complexity: O(n.n log n)
@@ -27,13 +27,13 @@
 #         existing_list =  res.get(ressort,[])
 #         existing_list.append(s)
 #         res[ressort] = existing_list
-#     print(list(res.values()))
+#     return (list(res.values()))
 
 # strs= ["act","pots","tops","cat","stop","hat"]
-# groupanagram(strs)
+# print(groupanagram(strs))
 
-solution:3
-# # time complexity: O(m * n) where m is the number of string and n is the length of longest string
+# solution:3
+# time complexity: O(m * n) where m is the number of string and n is the length of longest string
 from collections import defaultdict 
 def groupanagram(strs):
     res = defaultdict(list)
@@ -43,8 +43,8 @@ def groupanagram(strs):
             # c means character in that word
             count[ord(c) - ord('a')] +=1
         res[tuple(count)].append(s)
-    print(list(res.values()))
+    return (list(res.values()))
 
 strs= ["act","pots","tops","cat","stop","hat"]
-groupanagram(strs)    
+print(groupanagram(strs))    
 
